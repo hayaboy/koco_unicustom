@@ -1,0 +1,1 @@
+{"stages":[{"id":"6","name":"Build","children":[],"state":"failure","type":"STAGE","title":"Build","isSequential":false,"synthetic":false,"placeholder":false,"pauseDurationMillis":0,"totalDurationMillis":5631,"startTimeMillis":1781645674195,"agent":"built-in","url":"/job/kocoa_unicust_dev/1/stages/?selected-node=6"}],"complete":true}

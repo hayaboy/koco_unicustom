@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<confluence-configuration>
+  <setupStep>setuplicense</setupStep>
+  <setupType>custom</setupType>
+  <buildNumber>8804</buildNumber>
+  <properties>
+    <property name="access.mode">READ_WRITE</property>
+    <property name="attachments.dir">${confluenceHome}/attachments</property>
+    <property name="confluence.database.connection.type">database-type-standard</property>
+    <property name="confluence.setup.server.id">BL51-VWJV-2AVA-IGD8</property>
+    <property name="confluence.webapp.context.path"></property>
+    <property name="jwt.private.key">MIIG/AIBADANBgkqhkiG9w0BAQEFAASCBuYwggbiAgEAAoIBgQCKumOf/lJMr+Ub6ywfAT5qosMk7d3JPQiWtaLclXhR9HGwx9x+slISdc3ilRymWs+8StIjC1pKMuKm7b+A805PI/LbBXzSd9EpZSbpeX/LsthM8g/bCXhWdZYGzTtVaeBhNrDgjd1IIrhR/7ey+oyim6XhbsuuiOHm4FMakbDVhlpiSGS4ynqgjkz/CfzqZD9cOpgHnELm3aE3oQii+ZKvh/vJAOD1Qmt+xwNDpL2Vdj+/9/EAwA+/MrZq9M6ni1IZ7sBdexMNetPBbpHIC9JDRztQjYnJ0bT1qj87+BgpYNBl9UYLgnjrCLiNR6TzDhVHjkMzJghqxyaXvFNh/bQfzWDbE+2Hi3BynOQUS01RknN7zbcgS+BW6kcdORW/9KmeQLbH3wt/qvSzRwzXkR3ninMBK5vAz9olMQkKIPOxZwkg814/JjaM1Oz5Cx1B5VCU7+GyJNcbmsc4NFT4PPGbQB3iRnMRbsqlkg9HLWz//u3XUQ2fGPwftbQFVlcIxmMCAwEAAQKCAYAQAUsHJWdHU6/CFdLETPdvhBGxjAPfeLwp7xC4FEKKagJH2/cTYu1XFeJH9t4UTzvSRGuUAXZMQyylB57leKybMtGM9UgeXBZ0iSgBHbRhwuNzlSXBJomMqApEBJ+IzitF6/JiJdvWu7K6Ox9tdbyN8hkkNg0nuMEfStgro41cRSDeX+3G6A1XwrMdZYCZZjFtKZFqp1uMmRtFeL2vV83VlIG3AfPyN9SBDuLQhgwdV0QpmKhkZsQqUeZ71nyVFdyYyLHD7DxOMOjggbTV1d58rWT2dO2S0AduSMQuaGXFCY6IQhFwvmhfjsC0Z5asEdfKbndJ64PUn7vcWQLbxoYBWQyoY/yR9qcr8S8ehMAdgrgR7uK6oUoBR2mrzMbqIO7CAuBYG3kOndS3/g/snvZIfLXu8Vr1dS7ZRh3FJZarzEv0mCYQeHIf4rj2TpinfZA2oeVUMf05d3tPuX9Jsm7dJ492JthDok2jVNcLjlfOcLSTv9PBcs+MtZ6V3mGDXCECgcEA+e72xIyML2e1GcI3apHGXSRNmUfIzT7eUkak5YiEHwU6SLMvrMG2EaPOB5ZQ2ils8Q5qxcoDLIOBbyY+LTuvCjlAbQCfSE8O9UAxvaN0P1dC6BfmV/XpFagYtKq+sHgB76zR/H44lPDxv2xQcKUfbRZoBtIZePYcyStqnGQbs1bvS2Cc7G7FsKnyCT9py+6Mq4KF/eo53VtKjOT6WynMSLTRdwOr1TAFB4W2sW+/Hprz5Sl2MsaerDv0ZGr7cAMzAoHBAI4YauAz5OBnUno3VAyZoAJPbhw9l9L5wiTA7voElMVGxz+aiNmpmSvVhM6/i9bI92u4Ond9WFwbm8+cpPC5bWeuq87r1B+A3vJ29+SPCt4PzE0vgzJPguZV9L26OsrUAysEoPGTgPGagyUOtfImTPrPG0Z8hXg6kCTEVtgSyAhBVrbtpDfZlVkB4b7RdUtuU+cwWPVcY+f85VnardRxJnzRf8Hkmu7TotuNTFlKlXE8U/4gbizATUiBDUg/HAUwEQKBwEGsplFNcUS/ppnnK/Kn7YzqDi356+zq2Tabc5cRAU65a/BQjXWCzVnjRi8+M26wNf09wZbJl33p7GgNj4cJSNyR4LkD0dcJVy/gt3FScyh1wJIGPbPdXWsgaaWHvGXYkwGs0tzbOfkBOzUGvDhtW02p9pncOW9MlJHUA8amk5TTgju3XmTOUsoyTfRaIm3A+FvVB2qKUrw00ekl/hdYa2KriOMSJuP1I00vuKr1Zy4en3oXJAUBpg4yDu0YI4vyewKBwEAWNy3DefjT4NkKVzgPmaExHeJSzUT0LGHTOnU817RaBcdj9VDmMxUYCfwNXA6VOTI2Nvhpag6wzQdICQQhPXzDxO1gY52JzAPjME6/TRF2Yph1U2C/h7RHFEj100pjcMJYJhaOhltxarCt/9Wk/JcqDY0u4CunjhdnDhwJ7Hn8rhV2/NfLpJYuSRh887//lIvyvEx9TPn2j6KFBF2KYudsvYg/iLkqbotDISosf1ZA9Ujqa4Z3fOO0gL8S55pXYQKBwE/mgicZoj6sIOf6qRobUCu2birXQXwfWNvZK3YNRtQXiU5Kx/NQ2iBiVMU+Bf2yOx2iRPSMu6RhYpg5lUbZ3kMDE0l9MWZGpeECHC5cueps+6v+cxnj8MLzkJQKyauvPF50YXQ4poIbzYoXON3GUcW+sp8/bRzKgS2SOEdjyiPqunkh1gmH2PDuWDdRN2cfWtYhKsl5qrdPRTAVwjbPJMDtU4C19IIt9gHdXY4RjnWs/1ditROEReV6eINPA/A3iw==</property>
+    <property name="jwt.public.key">MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAirpjn/5STK/lG+ssHwE+aqLDJO3dyT0IlrWi3JV4UfRxsMfcfrJSEnXN4pUcplrPvErSIwtaSjLipu2/gPNOTyPy2wV80nfRKWUm6Xl/y7LYTPIP2wl4VnWWBs07VWngYTaw4I3dSCK4Uf+3svqMopul4W7Lrojh5uBTGpGw1YZaYkhkuMp6oI5M/wn86mQ/XDqYB5xC5t2hN6EIovmSr4f7yQDg9UJrfscDQ6S9lXY/v/fxAMAPvzK2avTOp4tSGe7AXXsTDXrTwW6RyAvSQ0c7UI2JydG09ao/O/gYKWDQZfVGC4J46wi4jUek8w4VR45DMyYIascml7xTYf20H81g2xPth4twcpzkFEtNUZJze823IEvgVupHHTkVv/SpnkC2x98Lf6r0s0cM15Ed54pzASubwM/aJTEJCiDzsWcJIPNePyY2jNTs+QsdQeVQlO/hsiTXG5rHODRU+Dzxm0Ad4kZzEW7KpZIPRy1s//7t11ENnxj8H7W0BVZXCMZjAgMBAAE=</property>
+    <property name="lucene.index.dir">${localHome}/index</property>
+    <property name="struts.multipart.saveDir">${localHome}/temp</property>
+    <property name="synchrony.encryption.disabled">true</property>
+    <property name="synchrony.proxy.enabled">true</property>
+    <property name="webwork.multipart.saveDir">${localHome}/temp</property>
+  </properties>
+</confluence-configuration>
